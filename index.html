@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Git Mastery | Guia de Gerência de Configuração</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-content">
+            <span class="logo"><strong>Git</strong></span>
+            <ul class="nav-links">
+                <li><a href="#teoria">Teoria</a></li>
+                <li><a href="#fluxo">Fluxo</a></li>
+                <li><a href="#pratica">Prática</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container">
+            <h1>Gerência de Configuração</h1>
+            <p>O guia definitivo sobre a arte de controlar a evolução do software.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- SEÇÃO TEÓRICA COMPLETA -->
+        <section id="teoria" class="section">
+            <h2 class="section-title">Conceitos Fundamentais</h2>
+            <div class="grid">
+                <div class="card">
+                    <div class="card-icon">⚙️</div>
+                    <h3>Gerência de Configuração</h3>
+                    <p>Conjunto de processos para garantir a integridade do produto ao longo do ciclo de vida.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🔄</div>
+                    <h3>Controle de Versão</h3>
+                    <p>O mecanismo que rastreia cada alteração feita no código, permitindo voltar no tempo.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">📦</div>
+                    <h3>Item de Configuração</h3>
+                    <p>Qualquer artefato (código, manual, diagrama) que precisa ser controlado individualmente.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO DE FLUXO (O CORAÇÃO DO SEU EXEMPLO) -->
+        <section id="fluxo" class="section highlight">
+            <h2 class="section-title">A Estrutura do Git</h2>
+            <div class="concepts-flex">
+                <div class="concept-item">
+                    <h4>Trunk (Main)</h4>
+                    <p>A linha principal. Representa o estado atual e funcional do software em produção.</p>
+                </div>
+                <div class="concept-item">
+                    <h4>Branch</h4>
+                    <p>Ramificação para desenvolvimento paralelo sem afetar a linha principal.</p>
+                </div>
+                <div class="concept-item">
+                    <h4>Baseline</h4>
+                    <p>Ponto de referência estável e aprovado. Geralmente marcado com uma Tag.</p>
+                </div>
+            </div>
+        </section>
+
+      <!-- COMANDOS GERAIS DO GIT -->
+<section id="pratica" class="section">
+    <h2 class="section-title">Guia de Comandos Git</h2>
+    
+    <div class="commands-list">
+        <div class="cmd-item">
+            <span class="cmd-title">Configuração e Início</span>
+            <code>git init</code> - Inicia um repositório local.<br>
+            <code>git clone [url]</code> - Copia um repositório remoto.
+        </div>
+
+        <div class="cmd-item">
+            <span class="cmd-title">Ciclo de Alterações</span>
+            <code>git add .</code> - Prepara os arquivos (Staging Area).<br>
+            <code>git commit -m "mensagem"</code> - Grava a foto (snapshot) do projeto.<br>
+            <code>git status</code> - Verifica o estado atual dos arquivos.
+        </div>
+
+        <div class="cmd-item">
+            <span class="cmd-title">Sincronização Remota</span>
+            <code>git push origin [branch]</code> - Envia para o servidor.<br>
+            <code>git pull origin [branch]</code> - Traz as novidades e faz o merge.
+        </div>
+
+        <div class="cmd-item">
+            <span class="cmd-title">Ramificação e Fusão</span>
+            <code>git branch</code> - Lista as branches existentes.<br>
+            <code>git merge [branch]</code> - Une o trabalho de outra branch na atual.<br>
+            <code>git stash</code> - "Guarda" alterações inacabadas para limpar o ambiente.
+        </div>
+    </div>
+
+    <!-- TABELA COMPARATIVA -->
+    <div class="comparison-container">
+        <h3 class="sub-title">Navegação: Checkout vs Switch</h3>
+        <table class="ops-table">
+            <thead>
+                <tr>
+                    <th>Ação</th>
+                    <th>Comando Clássico (Checkout)</th>
+                    <th>Comando Moderno (Switch)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Trocar de Branch</td>
+                    <td><code>git checkout [nome]</code></td>
+                    <td><code>git switch [nome]</code></td>
+                </tr>
+                <tr>
+                    <td>Criar Nova Branch e Entrar</td>
+                    <td><code>git checkout -b [nome]</code></td>
+                    <td><code>git switch -c [nome]</code></td>
+                </tr>
+                <tr>
+                    <td>Restaurar Arquivos</td>
+                    <td><code>git checkout -- [arquivo]</code></td>
+                    <td>N/A (Usa-se <code>git restore</code>)</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Seminário sobre Git - Engenharia de Software I</p>
+    </footer>
+
+</body>
+
+</html>
